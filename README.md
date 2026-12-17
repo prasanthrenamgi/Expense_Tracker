@@ -125,5 +125,3 @@ The objective of this project is to provide a simple and efficient platform for 
 GitHub: [@prasanthrenamgi](https://github.com/prasanthrenamgi)
 
 ---
-
-*Note: Preserve the original developer's attribution and applicable licence information when redistributing or modifying this project.*
